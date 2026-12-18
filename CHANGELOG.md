@@ -3,6 +3,14 @@
 Semua perubahan penting pada proyek ini dicatat di file ini.
 
 ## [Unreleased]
+- Indikator proses setelah item ditekan (temuan pengujian pengguna).
+
+## [0.5.0] - 2026-12-19
+### Added
+- `UX-SPEC.md`, `DESIGN-SYSTEM.md`, `INTERACTION-SPEC.md`, `ACCEPTANCE-CRITERIA.md`, dan `PERBANDINGAN.md`.
+
+### Changed
+- `agent.md` diganti nama menjadi `AGENTS.md` dan diperbarui agar merujuk ke dokumen spesifikasi baru.
 
 ## [0.4.0] - 2026-11-25
 ### Changed
@@ -22,8 +30,9 @@ Semua perubahan penting pada proyek ini dicatat di file ini.
 
 ## [0.2.0] - 2026-11-25
 ### Added
-- Source code awal prototype pembayaran UKT InfoKHS versi hitam putih, 6 halaman terpisah: `index.html`, `item-terpilih.html`, `daftar-item.html`, `konfirmasi.html`, `pilih-bank.html`, `nomor-va.html`, ditambah `app.js` dan `style.css`.
+- Source code awal prototype pembayaran UKT InfoKHS versi hitam putih, 6 halaman terpisah, ditambah `app.js` dan `style.css`.
 - Total pembayaran dihitung dari item yang terpilih, sehingga menekan item yang sama berulang tidak menambah nominal (maksimal Rp 5.800.000).
+- Deployment lewat GitHub Pages.
 
 ## [0.1.0] - 2026-11-24
 ### Added
